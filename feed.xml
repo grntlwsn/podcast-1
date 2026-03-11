@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>My Personal Podcast</title>
+  <description>Test feed for Pocket Casts</description>
+  <link>https://grntlwsn.github.io/podcast</link>
+
+  <item>
+    <title>Episode 1</title>
+    <enclosure url="https://cdn.subsplash.com/audios/WXRMST/5a19530f-16de-479b-8175-637fb6da216a/audio.mp3" type="audio/mpeg"/>
+    <guid>episode1</guid>
+  </item>
+
+</channel>
+</rss>
